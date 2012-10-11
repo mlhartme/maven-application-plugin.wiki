@@ -14,9 +14,9 @@ Setup:
 Add
 
     <plugin>
-      <groupId>net.sf.beezle.maven.plugins</groupId>
+      <groupId>net.oneandone.maven.plugins</groupId>
       <artifactId>application</artifactId>
-      <version>1.3.5</version>
+      <version>1.4.0</version>
       <configuration>
         <name>yourapp</name>
         <main>foo.yourapp.Main</main>
