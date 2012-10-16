@@ -41,7 +41,7 @@ Note 2: you can use zip -l to list the files in the resulting application file; 
 Duplicate Files
 ---------------
 
-The application file contains a jar file that's a merger of a transitve dependencies of typ jar (runtime and compile) of your project. What happens if two dependencies contain a file foo/bar.class? Without additional configuration, the plugin fails with an "duplicate file" error message.
+The application file contains a jar file that's a merger of all transitve dependencies of type jar (runtime and compile) plus the classes in your project. What happens if two dependencies contain a file foo/bar.class? Without additional configuration, the plugin fails with an "duplicate file" error message.
 
 To fix the build, you have to configure how to deal with the duplicate file. You have four options:
 
@@ -64,6 +64,8 @@ would silence all "duplicate file" errors reported by the plugin.
 
 Alternatives
 ------------
+
+Other plugins provide functionality to the application plugin:
 
   * Maven's Shade Plugin can package all classes into a single jar file, but it cannot add the Launcher Script to this jar. You always end up with your application in two files.
   * Same with Maven's Assembly Plugin.
