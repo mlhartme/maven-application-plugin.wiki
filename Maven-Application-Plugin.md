@@ -61,3 +61,9 @@ All parameters accept comma-separated paths with Ant-style wild cards. For examp
     <overwrite>**/*</overwrite>
 
 would silence all "duplicate file" errors reported by the plugin.
+
+Alternatives
+------------
+
+  * Maven's Shade Plugin can package all classes into a single jar file, but it cannot add the Launcher Script to this jar. You always end up with your application in two files.
+  * Same with Maven's Assembly Plugin.
