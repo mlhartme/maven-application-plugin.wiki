@@ -1,4 +1,4 @@
-Generates an application file. An application file is a single file containing your entire Java application, it's all you need to distribute and run it. Technically, an application file is a Bash shell script with an appended executable jar file (which contains all application classes in its dependencies). You can invoke it directly or you can pass it as an argument to java -jar. You can rename it without breaking the application.
+Generates an application file. An application file is a single file containing your entire Java application, it's all you need to distribute and run it. Technically, an application file is a Bash shell script with an appended executable jar file (which contains all application classes and its dependencies). You can invoke it directly or you can pass it as an argument to java -jar. You can rename it without breaking the application.
 
 Prerequisites:
 
@@ -14,7 +14,7 @@ Add
     <plugin>
       <groupId>net.oneandone.maven.plugins</groupId>
       <artifactId>application</artifactId>
-      <version>1.4.1</version>
+      <version>1.4.2</version>
       <configuration>
         <name>yourapp</name>
         <main>foo.yourapp.Main</main>
