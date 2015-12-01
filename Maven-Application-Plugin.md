@@ -34,7 +34,7 @@ Note: to deploy the application into your Maven repository, run mvn deploy. The 
 
 Note 2: you can use zip -l to list the files in the resulting application file; jar tf (as of jdk 1.6.0_24) fails.
 
-[Generated documentation](http://mlhartme.github.com/maven-application-plugin/)
+[Generated documentation](http://mlhartme.github.io/maven-application-plugin/application/)
 
 Duplicate Files
 ---------------
