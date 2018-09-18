@@ -3,8 +3,7 @@ Generates an application file. An application file is a single file containing y
 Prerequisites:
 
 * Java 7
-* the application file works for Linux or Mac OS. Windows is not supported
-* application files do not work with GCJ (I've tested 4.5.2)
+* the application file works for Linux or Mac OS. Windows is not supported - contributions welcome!
 * if you want to build the plugin: Maven 3
 
 Setup:
@@ -14,7 +13,7 @@ Add
     <plugin>
       <groupId>net.oneandone.maven.plugins</groupId>
       <artifactId>application</artifactId>
-      <version>1.5.1</version>
+      <version>1.6.2</version>
       <configuration>
         <name>yourapp</name>
         <main>foo.yourapp.Main</main>
